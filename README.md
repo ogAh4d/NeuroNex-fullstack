@@ -1,3 +1,3 @@
-### Baisic routes
+### Basic routes
 -> for normal user
 -> 
